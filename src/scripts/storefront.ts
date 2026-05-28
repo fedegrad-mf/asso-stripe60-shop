@@ -15,7 +15,7 @@ const customerIdEl = document.getElementById('customerId') as HTMLInputElement |
 const portalButton = document.getElementById('portalButton');
 
 if (!productsEl || !statusEl || !customerIdEl || !portalButton) {
-  throw new Error('Elementi UI mancanti');
+  throw new Error('Elementi UI richiesti non trovati: products, status, customerId o portalButton');
 }
 
 const formatPrice = (amount: number | null, currency: string, interval: string | null) => {

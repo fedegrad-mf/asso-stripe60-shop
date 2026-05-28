@@ -35,7 +35,7 @@ export const GET: APIRoute = async ({ request, url }) => {
         subscriptions: subscriptions.data.map((subscription) => ({
           id: subscription.id,
           status: subscription.status,
-          currentPeriodEnd: subscription.items.data[0]?.current_period_end ?? null,
+          current_period_end: subscription.items.data[0]?.current_period_end ?? null,
           priceId: subscription.items.data[0]?.price.id ?? null
         }))
       }),
