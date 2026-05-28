@@ -1,0 +1,34 @@
+{
+  "name": "asso-stripe60-shop",
+  "version": "1.0.0",
+  "description": "Ecommerce realizzato tramite i moduli Subscription di Stripe",
+  "main": "index.js",
+  "scripts": {
+    "test": "astro check",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fedegrad-mf/asso-stripe60-shop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/fedegrad-mf/asso-stripe60-shop/issues"
+  },
+  "homepage": "https://github.com/fedegrad-mf/asso-stripe60-shop#readme",
+  "dependencies": {
+    "@astrojs/node": "^10.1.2",
+    "astro": "^6.4.1",
+    "stripe": "^22.2.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.9",
+    "typescript": "^6.0.3"
+  }
+}
