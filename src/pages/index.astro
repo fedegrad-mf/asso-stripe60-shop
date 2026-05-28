@@ -1,0 +1,43 @@
+---
+const title = 'Asso360 Shop';
+---
+
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title}</title>
+    <style>
+      :root { font-family: Inter, system-ui, sans-serif; color: #102030; }
+      body { margin: 0; background: #f7f9fc; }
+      main { max-width: 960px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+      h1 { margin-bottom: 0.75rem; }
+      p { line-height: 1.45; }
+      .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+      .card { background: #fff; border: 1px solid #d9e2ec; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 2px rgba(16,32,48,0.06); }
+      .price { font-size: 1.25rem; margin: 0.75rem 0; }
+      button { border: 0; border-radius: 6px; cursor: pointer; font-weight: 600; padding: 0.6rem 0.9rem; }
+      .buy { background: #635bff; color: #fff; }
+      .portal { background: #102030; color: #fff; }
+      .row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.5rem; }
+      input { border: 1px solid #bcccdc; border-radius: 6px; padding: 0.6rem 0.8rem; min-width: 280px; }
+      .status { margin-top: 1rem; font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Asso360 Ecommerce</h1>
+      <p>Acquista prodotti e abbonamenti digitali Asso360 con Stripe Subscription.</p>
+      <div class="row">
+        <input id="customerId" placeholder="Customer ID Stripe (opzionale)" />
+        <button class="portal" id="portalButton">Gestisci abbonamento</button>
+      </div>
+      <p id="status" class="status"></p>
+      <section class="products" id="products"></section>
+    </main>
+
+    <script>
+      import '../scripts/storefront';
+    </script>
+  </body>
+</html>
